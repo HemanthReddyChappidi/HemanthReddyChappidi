@@ -8,7 +8,7 @@ I enjoy building systems that connect machine learning with the infrastructure n
 
 I'm looking for a **working student role** in cloud engineering, DevOps or machine learning.
 
-[Portfolio](https://hemanthreddychappidi.github.io/) · [LinkedIn](https://www.linkedin.com/in/hemanth-reddy-chappidi-5932781b9/) · [Email](mailto:chappidihemanthreddy@gmail.com)
+[Portfolio](https://HemanthReddyChappidi.github.io/) · [LinkedIn](https://www.linkedin.com/in/hemanth-reddy-chappidi-5932781b9/) · [Email](mailto:chappidihemanthreddy@gmail.com)
 
 ---
 
