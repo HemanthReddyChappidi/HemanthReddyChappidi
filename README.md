@@ -9,7 +9,7 @@
   <a href="mailto:chappidihemanthreddy@gmail.com">Email</a>
 </p>
 
-I’m **Hemanth**, an AI and machine learning master’s student at **TU Darmstadt**. At AU Small Finance Bank, I helped move infrastructure to AWS and built CI/CD pipelines for machine learning services. Now I’m exploring both sides of that work, from training models to deploying the APIs that serve them.
+I’m **Hemanth**, an AI and machine learning master’s student at **TU Darmstadt**. At AU Small Finance Bank, I administered and maintained **Linux and Windows servers** and **AWS infrastructure**. I also built CI/CD pipelines for machine learning services. My projects here cover model training, deployment and automation.
 
 **Open to working student roles** · 20 hours a week · Frankfurt area or remote within Germany
 
@@ -100,7 +100,8 @@ sudo -u gitlab-runner mvn -version
 **AU Small Finance Bank** · Senior Unit Manager, Data Centre Infrastructure  
 July 2024 – August 2025 · Bengaluru, India
 
-- Patched and hardened **100+ Linux and Windows servers** during a migration to AWS.
+- Managed day-to-day operations for **Linux and Windows servers**, including patching and hardening **100+ servers** during the bank’s migration to AWS.
+- Administered and maintained **AWS infrastructure**, including EC2 instances, S3 storage, VPC networking and IAM permissions.
 - Automated recurring configuration and patch installation with Bash and Ansible Tower.
 - Built Jenkins pipelines for Python ML services and Java applications, with SonarQube for code analysis and Black Duck for dependency checks.
 
@@ -118,7 +119,8 @@ April – July 2024 · Bengaluru, India
 
 | Area | Technologies |
 | --- | --- |
-| Cloud and systems | `EC2` `S3` `IAM` `VPC` `CloudFormation` `Linux` `Docker` `Nginx` |
+| Systems administration | `Linux` `Windows Server` `Docker` `Nginx` |
+| AWS administration | `EC2` `S3` `IAM` `VPC` `CloudFormation` |
 | Automation | `GitLab CI/CD` `Jenkins` `Ansible Tower` `Bash` `Git` |
 | Models and experiments | `Python` `PyTorch` `TensorFlow` `scikit-learn` `XGBoost` `MLflow` |
 | APIs and data | `FastAPI` `Streamlit` `FAISS` `PostgreSQL` `pandas` |
